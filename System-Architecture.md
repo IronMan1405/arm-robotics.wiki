@@ -51,7 +51,7 @@ Provides the visual input and basic perception capabilities required by the robo
 
 ### 5. Hardware Interface
 
-**Repository:** `arm_hardware`
+**Repository:** `arm_driver`
 
 Responsible for communication with the physical robot and its actuators.
 
