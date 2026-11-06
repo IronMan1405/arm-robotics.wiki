@@ -20,7 +20,7 @@ This wiki serves as the central documentation hub for the project's architecture
 
 ## Project Repositories
 
-See the [main repository README](https://github.com/IronMan1405/arm_robotics/blob/main/README.md) for the complete list of component repositories.
+See the [main repository README](https://github.com/IronMan1405/arm-robotics/blob/main/README.md) for the complete list of component repositories.
 
 ## Project Scope
 
